@@ -1,0 +1,1 @@
+Place analysis figures and visual outputs in this directory.

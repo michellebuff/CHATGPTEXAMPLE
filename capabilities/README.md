@@ -1,0 +1,1 @@
+Create one folder per capability here, with README.md, spec.md, and the model file inside each capability folder.

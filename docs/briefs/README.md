@@ -1,0 +1,1 @@
+Place project briefs written before work begins in this directory.
